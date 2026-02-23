@@ -1,0 +1,11 @@
+{
+  "num_sessions": 10,
+  "top_n_messages": 20,
+  "score_threshold": 2,
+  "ignored_patterns": [
+    "^\\[cron:",
+    "^HEARTBEAT_OK"
+  ],
+  "temporal_decay": 0.95,
+  "session_dir": "~/.openclaw/agents/main/sessions"
+}

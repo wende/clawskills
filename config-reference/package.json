@@ -1,0 +1,27 @@
+{
+  "name": "config-reference",
+  "version": "1.0.0",
+  "description": "Interactive OpenClaw configuration reference with schema clarifications",
+  "main": "index.js",
+  "bin": {
+    "config-reference": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "openclaw",
+    "configuration",
+    "documentation",
+    "reference"
+  ],
+  "author": "OpenClaw Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/openclaw"
+  }
+}
