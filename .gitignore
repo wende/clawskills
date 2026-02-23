@@ -1,18 +1,22 @@
-# Python
-__pycache__/
-*.py[cod]
-venv/
-.venv/
+# Ignore everything by default
+*
 
-# OS
-.DS_Store
+# Allow directory traversal
+!*/
 
-# Temp
-*.tmp
-tmp/
+# Whitelist file types
+!*.md
+!*.ts
+!*.py
+!*.sh
+!*.json
+!.gitignore
 
-# ClawhHub metadata
-.clawhub/
-
-# Skill output (generated)
+# Re-ignore these directories entirely
+**/.auth/
+**/.clawhub/
 **/output/
+**/__pycache__/
+**/venv/
+**/.venv/
+**/node_modules/
